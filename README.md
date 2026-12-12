@@ -1,5 +1,7 @@
 # Sharif Haason @sharifhsn
-I am a 23-year-old master's in financial engineering student at Stevens Institute of Technology.
+I'm a Product Engineer at Monark Markets.
+
+[sharifhsn.dev](https://sharifhsn.dev/) · [Resume](https://sharifhsn.dev/resume/)
 
 ## About Me
 
@@ -15,22 +17,28 @@ I am always following current events and markets, and I love to dive deep into t
 
 ## Education
 
-**Stevens Institute of Technology** — Master's in Financial Engineering (expected graduation December 2025)
+**Stevens Institute of Technology** — Master's in Financial Engineering (December 2025)
 * Studied the pricing of derivatives in equity, fixed income, and credit markets using analytical and computational methods like finite difference, Monte Carlo simulation, and trees.
-* Currently completing a master's thesis constructing a new kind of implied tree to price path-dependent interest rate derivatives.
+* Research capstone: [Implied Willow Tree for Treasury Futures](https://fsc.stevens.edu/implied-willow-tree-for-treasury-futures/).
 
-**Rutgers University** — Undergraduate Degree in Computer Science
+**Rutgers University** — Bachelor's in Computer Science (January 2024)
 * Educated on a wide variety of topics, ranging from low-level OS development, to data science and artificial intelligence, and to programming language theory. This is where my passion for coding comes from.
 
 ---
 
 ## Experience
 
+**Monark Markets** — Product Engineer (April 2026 – present)
+
+**OurFirm.ai** — Data Engineer (February 2026 – April 2026)
+
+**El Mashta LLC** — AI Engineer (June 2025 – September 2025)
+
 **Hanlon Financial Systems Lab, Stevens Institute of Technology** — Lab Assistant
-* Assist students and faculty with using lab workstations and Bloomberg Terminals.
+* Assisted students and faculty with using lab workstations and Bloomberg Terminals.
 * Engaged in long-term projects, such as a software refresh of all workstations and a virtual machine manager for H100 GPUs.
 
-**Cloudnosys** — DevSecOps
+**Cloudnosys** — DevSecOps Engineer (June 2023 – September 2024)
 * Wrote security controls in JavaScript used to audit AWS accounts for compliance with security protocols.
 
 **Rutgers University** — Intern
